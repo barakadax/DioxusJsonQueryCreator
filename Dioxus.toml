@@ -1,0 +1,8 @@
+[application]
+name = "json-query-creator"
+default_platform = "web"
+out_dir = "dist"
+asset_dir = "assets"
+
+[web.app]
+title = "Custom JSON Query Builder"

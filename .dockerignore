@@ -1,0 +1,7 @@
+.dockerignore
+target/
+dist/
+.git/
+.vscode/
+*.md
+.gitignore
